@@ -1,0 +1,950 @@
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.61 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3359
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.22 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3379
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.31 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3399
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.29 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3419
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.37 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3439
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.74 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3459
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.38 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3479
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.53 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3499
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.78 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3519
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.75 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3539
+READ ERRORS: 0
+================================
+
+EVENT,191708,STATE,WARNING,ANGLE,20.13
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +20.13 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 0.05 s
+ALERT: OFF
+SAMPLE COUNT: 3559
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +23.34 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 1.05 s
+ALERT: OFF
+SAMPLE COUNT: 3579
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +21.85 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 2.05 s
+ALERT: OFF
+SAMPLE COUNT: 3599
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +21.44 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 3.05 s
+ALERT: OFF
+SAMPLE COUNT: 3619
+READ ERRORS: 0
+================================
+EVENT,195708,ALERT,ON,ANGLE,22.70
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.70 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 4.05 s
+ALERT: ON
+SAMPLE COUNT: 3639
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.48 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 5.05 s
+ALERT: ON
+SAMPLE COUNT: 3659
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.20 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 6.05 s
+ALERT: ON
+SAMPLE COUNT: 3679
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.53 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 7.05 s
+ALERT: ON
+SAMPLE COUNT: 3699
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.51 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 8.05 s
+ALERT: ON
+SAMPLE COUNT: 3719
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.72 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 9.05 s
+ALERT: ON
+SAMPLE COUNT: 3739
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.84 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 10.05 s
+ALERT: ON
+SAMPLE COUNT: 3759
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.45 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 11.05 s
+ALERT: ON
+SAMPLE COUNT: 3779
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.87 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 12.05 s
+ALERT: ON
+SAMPLE COUNT: 3799
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.72 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 13.05 s
+ALERT: ON
+SAMPLE COUNT: 3819
+READ ERRORS: 0
+================================
+
+EVENT,205708,STATE,ACCEPTABLE,ANGLE,19.37
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +19.37 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3839
+READ ERRORS: 0
+================================
+
+EVENT,205769,STATE,WARNING,ANGLE,20.01
+
+EVENT,205808,STATE,ACCEPTABLE,ANGLE,20.00
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.48 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3859
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +17.79 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3879
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +17.61 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3899
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.29 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3919
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.17 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3939
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.64 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3959
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.59 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3979
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.51 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 3999
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.38 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4019
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.27 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4039
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.35 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4059
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.65 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4079
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.46 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4099
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.48 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4119
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.56 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4139
+READ ERRORS: 0
+================================
+
+EVENT,221108,STATE,WARNING,ANGLE,20.64
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +29.43 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 0.65 s
+ALERT: OFF
+SAMPLE COUNT: 4159
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +32.36 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 1.65 s
+ALERT: OFF
+SAMPLE COUNT: 4179
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +34.00 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 2.65 s
+ALERT: OFF
+SAMPLE COUNT: 4199
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +38.49 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 3.65 s
+ALERT: OFF
+SAMPLE COUNT: 4219
+READ ERRORS: 0
+================================
+EVENT,225108,ALERT,ON,ANGLE,38.91
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +38.83 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 4.65 s
+ALERT: ON
+SAMPLE COUNT: 4239
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +38.61 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 5.65 s
+ALERT: ON
+SAMPLE COUNT: 4259
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +40.26 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 6.65 s
+ALERT: ON
+SAMPLE COUNT: 4279
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +39.24 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 7.65 s
+ALERT: ON
+SAMPLE COUNT: 4299
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +39.15 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 8.65 s
+ALERT: ON
+SAMPLE COUNT: 4319
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +38.88 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 9.65 s
+ALERT: ON
+SAMPLE COUNT: 4339
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +39.25 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 10.65 s
+ALERT: ON
+SAMPLE COUNT: 4359
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +39.44 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 11.65 s
+ALERT: ON
+SAMPLE COUNT: 4379
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +39.01 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 12.65 s
+ALERT: ON
+SAMPLE COUNT: 4399
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +38.69 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 13.65 s
+ALERT: ON
+SAMPLE COUNT: 4419
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +38.95 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 14.65 s
+ALERT: ON
+SAMPLE COUNT: 4439
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +39.50 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 15.65 s
+ALERT: ON
+SAMPLE COUNT: 4459
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +41.13 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 16.65 s
+ALERT: ON
+SAMPLE COUNT: 4479
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +22.96 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 17.65 s
+ALERT: ON
+SAMPLE COUNT: 4499
+READ ERRORS: 0
+================================
+
+EVENT,239208,STATE,ACCEPTABLE,ANGLE,17.06
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +17.57 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4519
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.38 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4539
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.62 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4559
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.69 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4579
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.73 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4599
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +19.42 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4619
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +19.50 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4639
+READ ERRORS: 0
+================================
+
+EVENT,246108,STATE,WARNING,ANGLE,20.04
+
+EVENT,246158,STATE,ACCEPTABLE,ANGLE,19.47
+
+EVENT,246308,STATE,WARNING,ANGLE,20.27
+
+EVENT,246358,STATE,ACCEPTABLE,ANGLE,19.90
+
+EVENT,246508,STATE,WARNING,ANGLE,20.18
+
+EVENT,246558,STATE,ACCEPTABLE,ANGLE,19.71
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +19.90 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4659
+READ ERRORS: 0
+================================
+
+EVENT,246858,STATE,WARNING,ANGLE,20.17
+
+EVENT,246958,STATE,ACCEPTABLE,ANGLE,19.89
+
+EVENT,247058,STATE,WARNING,ANGLE,20.36
+
+EVENT,247108,STATE,ACCEPTABLE,ANGLE,19.95
+
+EVENT,247208,STATE,WARNING,ANGLE,20.11
+
+EVENT,247258,STATE,ACCEPTABLE,ANGLE,19.84
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.06 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4679
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.21 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4699
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +18.32 deg
+RISK STATE: ACCEPTABLE
+WARNING HOLD TIME: 0.00 s
+ALERT: OFF
+SAMPLE COUNT: 4719
+READ ERRORS: 0
+================================
+
+EVENT,249958,STATE,WARNING,ANGLE,21.93
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +42.33 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 0.80 s
+ALERT: OFF
+SAMPLE COUNT: 4739
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +54.62 deg
+RISK STATE: WARNING
+WARNING HOLD TIME: 1.80 s
+ALERT: OFF
+SAMPLE COUNT: 4759
+READ ERRORS: 0
+================================
+
+EVENT,251769,STATE,CRITICAL,ANGLE,63.37
+EVENT,251769,ALERT,ON,ANGLE,63.37
+
+EVENT,251958,STATE,WARNING,ANGLE,51.59
+
+EVENT,252008,STATE,CRITICAL,ANGLE,63.53
+EVENT,252008,ALERT,ON,ANGLE,63.53
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +66.23 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4779
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +67.77 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4799
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +72.53 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4819
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +74.91 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4839
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +71.77 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4859
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +71.79 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4879
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +71.04 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4899
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +71.49 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4919
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +71.94 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4939
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +71.42 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4959
+READ ERRORS: 0
+================================
+
+================================
+PM-IT-06 FORWARD BENDING TEST
+================================
+MPU1 BENDING ANGLE: +71.85 deg
+RISK STATE: CRITICAL
+WARNING HOLD TIME: 0.00 s
+ALERT: ON
+SAMPLE COUNT: 4979
+READ ERRORS: 0
+================================
